@@ -1,0 +1,65 @@
+pipeline {
+
+agent any
+
+stages{
+
+stage(checkout stage)
+
+steps{
+
+ git branch: 'main',
+                    url: 'https://github.com/username/myapp.git'
+
+}
+}
+
+
+
+
+stage(maven build)
+
+steps{
+ sh 'mvn clean package'
+
+}
+}
+
+post {
+
+success {
+
+echo 'pipeline executed successfully'
+
+}
+
+
+failure {
+
+echo 'pipeline failed'
+
+}
+
+
+
+always{
+
+
+
+stage(Deploy in dev)
+
+when {
+
+branch 'dev'
+
+}
+
+steps{
+
+}
+
+
+
+
+
+
