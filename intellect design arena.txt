@@ -1,3 +1,54 @@
+1st round:
+
+1st round;
+1) jenkins installation pre-requisite
+2) how to configure argocd to GitHub?
+3)  Prometheus and Grafana dashboards and how to integrate with configmaps?
+4) Explain about helm chats and helm commands? 
+5) For rollback which helm command you used?
+6)jenkins -master slave architecture? How to configure master to slave?
+7) can we configure windows slave to master ? If yes ,can you explian briefly?
+8) write a shell script for deleting the file and recreate folders?
+9)What is IAM? Explain briefly?
+10) can you explian ci cd pipeline in your current project?
+11)iam user,role, policy, groups differnce?
+12) what is ingress ? Can you explian?
+13) which ingress controller are you used in your current project?
+14) how to write a manifest file using helm?
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+2st round:
+
+1)Ci/cd pipeline ---> paper lo pipeline rayammanru
+2) checkout stage lo na latest feature okate Ravali ante command em use chestam adigaru?-->git branch branch name url
+3) maven local libraries lekpothe internet nunchi download cheskuntadhi but nak ala vadhu nexus tho integrate cheylai ela chestav ani adigaru like ah libraries nexus nunchi teskovali annaru?
+4)ramkiran.com ane website end user search cheste backend lo adhi process em jaruguthundi and end ki response ela vastundi explian briefly?
+5) kubernets current version, and kubernets upgrades and installation?
+6)multi stage docker file and how to write using security policies?
+7) sonar quality profile vs quality gate?
+8)about helm comands like upgrade install history?
+9)explain kubernets architecture?
+10) jenkins agent vs label difference
+11)static vs dynamic builds
+12)can we integrate linux master with windows slave?if yes,how?
+
+
+
+
+
+3rd round :
 1) what is createcontainerconfigerror?
 2) what is crashoppbackoff error?
 3) where do you store secrets in kubernets?
