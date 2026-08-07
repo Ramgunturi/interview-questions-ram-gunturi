@@ -1,2 +1,2 @@
-# interview-questions-ram-gunturi
-comcast,sopra steria,hcl,intellect
+All interview questions
+
