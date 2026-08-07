@@ -1,4 +1,3 @@
-1st round:
 
 1st round;
 1) jenkins installation pre-requisite
@@ -16,19 +15,6 @@
 13) which ingress controller are you used in your current project?
 14) how to write a manifest file using helm?
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 2st round:
 
 1)Ci/cd pipeline ---> paper lo pipeline rayammanru
@@ -43,10 +29,6 @@
 10) jenkins agent vs label difference
 11)static vs dynamic builds
 12)can we integrate linux master with windows slave?if yes,how?
-
-
-
-
 
 3rd round :
 1) what is createcontainerconfigerror?
