@@ -1,0 +1,17 @@
+Comcast:
+1) what is the differnce between fork vs branch?
+2)what are branch protection rules?
+3) I am trying to remove docker image but am getting error what might be the reson?
+4) how do you pass arguments in docker?
+5) I want to run some instructions before CMD? How will you do?
+6)write a Docker file for open jdk 17 and app.jar ?
+7) unable to connect api server error? How do you troubleshoot?
+8) differnce between service and ingress?
+9) application is not working server is running how do you troubleshoot?
+10) my server consuming more memory how do you troubleshoot?
+11) what are init conatiners?
+12)on what basis you will push the code ?
+13) about s3 cross replication rule?
+14) in how many ways lamda will invoke?
+15)how do you deploy same image in all env?
+16)write a shell script to print even num in reverse oder?

@@ -1,0 +1,7 @@
+Sopra steria;
+1) write a terrform structure?
+2) write a shell script to find huge large files?
+3)how to execute a script ? Chmod -x
+4)how many Deployment files are in your production environment?
+5)what is the differnce between kubectl describe and kubectl logs?
+6)how to integrate sonarqube with jenkis?

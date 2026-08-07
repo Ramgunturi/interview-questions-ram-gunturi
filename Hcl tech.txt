@@ -1,0 +1,14 @@
+Hcl tech:
+1) if you lost a secret access key how do you recover it?
+2) After creating ec2 instance how many health checks it will check ? Instance check, system check?
+3)what is Elastic Ip?how to integrate with ec2?
+4)if you attach private subnet to internet gateway what will happen?
+6)how to connect aws to Terraform? Are you hardcoded secret keys in Terraform code? If not how do you secure? Store ENV varibles in GitHub 
+7) if you want to communicate more than two vps what you will use? Aws transition gateway
+8)aws s3 bucket policy?
+9)can you explain ci/cd process for ecs?
+10) about api gateway?
+11) differnce between alb vs nlb?
+12) how to test connectivity between two servers?
+13) what is task defination,task and service?
+14)my ec2 instance want to access other services in another account ? What type of permissions you will give?
