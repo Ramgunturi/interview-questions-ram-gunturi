@@ -1,0 +1,10 @@
+Infosys:
+1) aws bedrok, ai ?
+2) write a terrform code for Ec2 creation?and also install git , maven -- passing user data 
+3)how to copy files from one bucket to another bucket?
+4) ec2 to want to access s3 what type of role you will give?
+5)what is the storage for t2.micro?1gb memory ,1gb ram.
+6)k8s current version, Terraform current version, node port range?
+7) s3 life cycle rules?
+8)after ec2 creation what we can change like security groups,tag ?
+9) are you deploying latest version in production?
