@@ -1,0 +1,25 @@
+1) what is createcontainerconfigerror?
+2) what is crashoppbackoff error?
+3) where do you store secrets in kubernets?
+4)how to upgrade kubernets version?
+5) difference between deamonset and statefulset 
+6) what is pvc?
+7) if my application serving more traffic how do you handle?
+8)what is ingress? Which ingress controller are you used? Can you explian the paths?
+9) types of ingress controllers?
+10) if you deploy your application deployment sucessfull, using helm but no pods showing how do you troubleshoot?
+11)can you share your screen and write sed comand and awk command?
+12) I want error pods and I need to remove all error pods using one command?
+13)if I lost my pem key ,how do you restore?
+14) I am unable to connect server to putty, what might be the reeson?
+15) difference between ALB or nlb?
+16) if my cluster is in private subnet how do you upgrade?
+17)what is the role of kube-proxy in kubernets?
+18) how do you store sensitive information in jenkins pipeline?
+19) are you scanning the image for every job?
+20)which treshlod limit you used for hpa? Why not memory limits?
+21) difference between git reset vs git revert?
+22) what is git cherry pick?
+23)write a simple docker file?
+24) which command is used to build the Docker image?
+[9:49 pm, 7/8/2026] Kiran: 1)What is 500,501,502,502,40

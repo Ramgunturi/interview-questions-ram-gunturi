@@ -1,0 +1,24 @@
+
+L & T first round:
+
+1)What is 500,501,502,502,400 error ? What is the reason?
+2)If my Deployment is successful but enduser is unable to acess the application, how do you troubleshoot?
+3) How do you download plugins in jenkis?
+4) write a shell script for cpu grater than 80 should throw an elert?
+5)what is metrics logs and traces?
+6)wirte any 5 kubernets commands?
+7) what is git cherry pick?
+
+
+L & T second round:
+
+1) how many days it will take to develop the infra and build the ci/cd from scratch  and when it will go to production?how many days it will take to deploy the app in production?
+2) write a Docker file  to montior logs?
+3) how to restart docker conatiner?
+4) how to remove containers?
+5) write a Terraform code to create ec2 instance?
+6) I want to format Terraform code which command you used?
+7)what is blue-green deployment?
+8) what is multi stage docker file? What are the advantages?
+9) what are ansible handlers?
+10) what is reverse proxy? Why it is used?
